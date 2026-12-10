@@ -1,0 +1,13 @@
+split,model,n_test,pos,auc,lo,hi
+"S1 train non-PA/NY to 2023, test PA/NY 2024",LR,403,126,0.735,0.666,0.811
+"S1 train non-PA/NY to 2023, test PA/NY 2024",RF,403,126,0.725,0.659,0.799
+"S1 train non-PA/NY to 2023, test PA/NY 2024",HistGB,403,126,0.701,0.622,0.77
+"S1 train non-PA/NY to 2023, test PA/NY 2024",XGBoost,403,126,0.708,0.646,0.776
+"S2 train non-PA/NY, test PA/NY all waves",LR,750,240,0.746,0.693,0.799
+"S2 train non-PA/NY, test PA/NY all waves",RF,750,240,0.748,0.681,0.793
+"S2 train non-PA/NY, test PA/NY all waves",HistGB,750,240,0.748,0.693,0.798
+"S2 train non-PA/NY, test PA/NY all waves",XGBoost,750,240,0.743,0.692,0.787
+"S3 train 2022-2023, test 2024 (all states)",LR,6607,2456,0.76,0.737,0.781
+"S3 train 2022-2023, test 2024 (all states)",RF,6607,2456,0.755,0.736,0.774
+"S3 train 2022-2023, test 2024 (all states)",HistGB,6607,2456,0.747,0.726,0.768
+"S3 train 2022-2023, test 2024 (all states)",XGBoost,6607,2456,0.747,0.725,0.767

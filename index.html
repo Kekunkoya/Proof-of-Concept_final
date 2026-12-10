@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HSAN Proof of Concept v19 | Housing Stability AI Navigator (PA and NYC)</title>
+<meta name="description" content="Data-driven proof of concept for the Housing Stability AI Navigator: individual (with a resilience and history pilot profile), agency and developer views built on public Pennsylvania and New York City eviction-filing data, where the STGNN and opinion-dynamics model is the HSAN score, with five-domain risk scores, tipping points and a bias and fairness audit.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="collapse.css">
+<link rel="stylesheet" href="ind14.css">
+</head>
+<body>
+<header>
+<h1>Housing Stability AI Navigator (HSAN): Proof of Concept v19: STGNN + Opinion Dynamics HSAN Score, Five-Domain Risk and Tipping Points</h1>
+<p>Detect first, then time, then allocate. Public data for 68 counties in the county dashboard (63 Pennsylvania counties and the 5 NYC boroughs). Research prototype, not for casework decisions.</p>
+</header>
+<nav role="tablist" aria-label="Views">
+<button role="tab" id="t-hh" aria-selected="true" aria-controls="p-hh">1. Household app (public)</button>
+<button role="tab" id="t-ind" aria-selected="false" aria-controls="p-ind">2. Agency case view (staff)</button>
+<button role="tab" id="t-ag" aria-selected="false" aria-controls="p-ag">3. County dashboard (managers and grant writers)</button>
+<button role="tab" id="t-dev" aria-selected="false" aria-controls="p-dev">4. Developer</button>
+</nav>
+<div id="hsan-model" class="warn" style="margin:0;border-radius:0;border-left:0;border-bottom:1px solid #bbf7d0;background:#f0fdf4;color:#14532d"><b>The HSAN score is the STGNN + opinion-dynamics model.</b> The Housing Agency prediction in the Agency case view is a baseline, not the HSAN score. <button class="act" id="go-model" type="button" style="margin-left:8px">See the STGNN + OD model details</button><details style="margin-top:6px"><summary style="cursor:pointer"><b>More about the model and where results are</b></summary><p style="margin:6px 0 0">A 2-layer spatio-temporal graph network on the 70-unit PA and NYC county graph, with opinion-dynamics features (neighbor averaging, Ising order parameter, bounded confidence, hysteresis, critical slowing down). Test AUC <b>0.959</b> (0.91-1.00) in the earlier structural-proxy run. The new five-domain run with LSC eviction data and sentiment-informed OD is in the Developer tab (section 10) with its data in the Household app; persistence still beats every model there. The 30, 60, 90, 180 and 365-day county forecast is at the bottom of the Household app, with its test results in Developer section 11. The individual 30 to 365-day prediction from PA Housing Agency interaction data is the Agency case view (steps 1 to 3). The form now includes the contact-history fields (referrals at this contact, days since the last and first contact, month, county), so it uses full-history XGBoost, the best of the models compared; without them or for an unlisted county it uses intake-only XGBoost. It is a baseline, not the HSAN score. All model results are in Developer section 12. Persistence, logistic, gradient boosting, random forest and the other variants are foundational models it builds on. </p></details></div>
+<main>
+<section id="p-hh" role="tabpanel" aria-labelledby="t-hh"><div id="v17-app-top"></div><div id="hh-core"></div><div id="v17-app-bottom"></div></section>
+<section id="p-ind" role="tabpanel" aria-labelledby="t-ind" hidden></section>
+<section id="p-ag" role="tabpanel" aria-labelledby="t-ag" hidden></section>
+<section id="p-dev" role="tabpanel" aria-labelledby="t-dev" hidden></section>
+</main>
+<footer>Ekunkoya | Harrisburg University | HSAN Dissertation Proposal, 2026. Runs entirely in your browser; nothing you enter is stored or sent.</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="hhdata.js"></script>
+<script src="hh.js"></script>
+<script src="ind-profile.js"></script>
+<script src="agency-log.js"></script>
+<script src="od-individual.js"></script>
+<script src="lsc-data.js"></script>
+<script src="lsc-sentiment.js"></script>
+<script src="horizon-data.js"></script>
+<script src="horizon.js"></script>
+<script src="ind-horizon-data.js"></script>
+<script src="ind-horizon.js"></script>
+<script src="ind14.js"></script>
+<script src="ind-homeless-data.js"></script>
+<script src="ind-homeless.js"></script>
+<script src="v17.js"></script>
+<script src="yesno-data.js"></script>
+<script src="evict-data.js"></script>
+<script src="agency-hh-data.js"></script>
+<script src="v18.js"></script>
+<script src="collapse.js"></script>
+</body>
+</html>

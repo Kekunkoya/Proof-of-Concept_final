@@ -1,0 +1,445 @@
+group,day,cum_incidence,n
+All contacts,0,0.0,199933
+All contacts,5,0.02382798237409532,199933
+All contacts,10,0.028194445139121605,199933
+All contacts,15,0.030960371724527716,199933
+All contacts,20,0.03283099838445879,199933
+All contacts,25,0.034531568075305226,199933
+All contacts,30,0.036087089174873584,199933
+All contacts,35,0.03745254660311204,199933
+All contacts,40,0.038497896795426464,199933
+All contacts,45,0.03942320677426938,199933
+All contacts,50,0.04032851005086704,199933
+All contacts,55,0.04124381667858733,199933
+All contacts,60,0.04210410487513317,199933
+All contacts,65,0.04295438972055639,199933
+All contacts,70,0.04367463100138547,199933
+All contacts,75,0.04424482201537515,199933
+All contacts,80,0.044865029784977965,199933
+All contacts,85,0.04541021242116109,199933
+All contacts,90,0.04593538835509896,199933
+All contacts,95,0.04651558272021127,199933
+All contacts,100,0.047145793840936714,199933
+All contacts,105,0.047735991557171654,199933
+All contacts,110,0.0482911775444774,199933
+All contacts,115,0.04898641044749991,199933
+All contacts,120,0.04957160648817354,199933
+All contacts,125,0.05000675226200777,199933
+All contacts,130,0.05042189133359676,199933
+All contacts,135,0.05084703375630836,199933
+All contacts,140,0.05117214266779371,199933
+All contacts,145,0.05152726163264694,199933
+All contacts,150,0.05189238394862279,199933
+All contacts,155,0.05224750291347601,199933
+All contacts,160,0.05284770398083358,199933
+All contacts,165,0.053317861483597004,199933
+All contacts,170,0.053662977097327605,199933
+All contacts,175,0.05401309438661952,199933
+All contacts,180,0.054328199946982236,199933
+All contacts,185,0.054633302156222335,199933
+All contacts,190,0.05496841441883031,199933
+All contacts,195,0.055313530032560905,199933
+All contacts,200,0.05572866910414989,199933
+All contacts,205,0.056053778015635235,199933
+All contacts,210,0.0562688500647717,199933
+All contacts,215,0.05652393551839866,199933
+All contacts,220,0.05690406286105845,199933
+All contacts,225,0.05726418350147299,199933
+All contacts,230,0.05748425722617077,199933
+All contacts,235,0.05779436111097218,199933
+All contacts,240,0.058124471698018834,199933
+All contacts,245,0.05834454542271661,199933
+All contacts,250,0.05860463255190489,199933
+All contacts,255,0.05886972135665448,199933
+All contacts,260,0.05911980513472013,199933
+All contacts,265,0.059384893939469725,199933
+All contacts,270,0.05963497771753538,199933
+All contacts,275,0.0598750581444784,199933
+All contacts,280,0.060100133544737484,199933
+All contacts,285,0.06043524580734546,199933
+All contacts,290,0.06069533293653374,199933
+All contacts,295,0.0609104049856702,199933
+All contacts,300,0.061110472008122724,199933
+All contacts,305,0.061380562488433627,199933
+All contacts,310,0.06161063956425403,199933
+All contacts,315,0.061830713288951795,199933
+All contacts,320,0.06208579874257877,199933
+All contacts,325,0.06232087749396047,199933
+All contacts,330,0.06245592273411593,199933
+All contacts,335,0.06260097132539401,199933
+All contacts,340,0.06279603667228521,199933
+All contacts,345,0.06296609364136986,199933
+All contacts,350,0.06319116904162894,199933
+All contacts,355,0.0634412528196946,199933
+All contacts,360,0.06368133324663762,199933
+All contacts,365,0.06386639524240621,199933
+Homeless-services referral at this contact,0,0.0,7193
+Homeless-services referral at this contact,5,0.07618518003614626,7193
+Homeless-services referral at this contact,10,0.10871680800778534,7193
+Homeless-services referral at this contact,15,0.1288752954261087,7193
+Homeless-services referral at this contact,20,0.14069233977478104,7193
+Homeless-services referral at this contact,25,0.1504240233560406,7193
+Homeless-services referral at this contact,30,0.1591825385791742,7193
+Homeless-services referral at this contact,35,0.16808007785346865,7193
+Homeless-services referral at this contact,40,0.17489225636035033,7193
+Homeless-services referral at this contact,45,0.1823995551230363,7193
+Homeless-services referral at this contact,50,0.18782149311830948,7193
+Homeless-services referral at this contact,55,0.19240928680661754,7193
+Homeless-services referral at this contact,60,0.1979702488530516,7193
+Homeless-services referral at this contact,65,0.20200194633671625,7193
+Homeless-services referral at this contact,70,0.20603364382038092,7193
+Homeless-services referral at this contact,75,0.20992631725288474,7193
+Homeless-services referral at this contact,80,0.21270679827610176,7193
+Homeless-services referral at this contact,85,0.21590435145280135,7193
+Homeless-services referral at this contact,90,0.2185458084248575,7193
+Homeless-services referral at this contact,95,0.22118726539691366,7193
+Homeless-services referral at this contact,100,0.22341165021548728,7193
+Homeless-services referral at this contact,105,0.226470179341026,7193
+Homeless-services referral at this contact,110,0.2289726122619213,7193
+Homeless-services referral at this contact,115,0.23230918948978174,7193
+Homeless-services referral at this contact,120,0.23508967051299876,7193
+Homeless-services referral at this contact,125,0.23745307938273322,7193
+Homeless-services referral at this contact,130,0.23926039204782426,7193
+Homeless-services referral at this contact,135,0.2417628249687196,7193
+Homeless-services referral at this contact,140,0.24301404142916724,7193
+Homeless-services referral at this contact,145,0.2442652578896149,7193
+Homeless-services referral at this contact,150,0.24593354650354513,7193
+Homeless-services referral at this contact,155,0.24801890727095788,7193
+Homeless-services referral at this contact,160,0.2499652439872098,7193
+Homeless-services referral at this contact,165,0.2521896288057834,7193
+Homeless-services referral at this contact,170,0.2533018212150702,7193
+Homeless-services referral at this contact,175,0.2548310857778396,7193
+Homeless-services referral at this contact,180,0.2560823022382872,7193
+Homeless-services referral at this contact,185,0.2574725427498957,7193
+Homeless-services referral at this contact,190,0.25914083136382593,7193
+Homeless-services referral at this contact,195,0.26025302377311277,7193
+Homeless-services referral at this contact,200,0.26219936048936465,7193
+Homeless-services referral at this contact,205,0.2640066731544557,7193
+Homeless-services referral at this contact,210,0.26484081746142085,7193
+Homeless-services referral at this contact,215,0.26567496176838595,7193
+Homeless-services referral at this contact,220,0.2680383706381204,7193
+Homeless-services referral at this contact,225,0.26984568330321146,7193
+Homeless-services referral at this contact,230,0.27095787571249824,7193
+Homeless-services referral at this contact,235,0.2720700681217851,7193
+Homeless-services referral at this contact,240,0.2733212845822327,7193
+Homeless-services referral at this contact,245,0.2742944529403587,7193
+Homeless-services referral at this contact,250,0.2755456694008063,7193
+Homeless-services referral at this contact,255,0.2762407896566106,7193
+Homeless-services referral at this contact,260,0.276796885861254,7193
+Homeless-services referral at this contact,265,0.2773529820658974,7193
+Homeless-services referral at this contact,270,0.27860419852634505,7193
+Homeless-services referral at this contact,275,0.2788822466286668,7193
+Homeless-services referral at this contact,280,0.2798554149867927,7193
+Homeless-services referral at this contact,285,0.2804115111914361,7193
+Homeless-services referral at this contact,290,0.28110663144724035,7193
+Homeless-services referral at this contact,295,0.2822188238565272,7193
+Homeless-services referral at this contact,300,0.2830529681634923,7193
+Homeless-services referral at this contact,305,0.2843041846239399,7193
+Homeless-services referral at this contact,310,0.2852773529820659,7193
+Homeless-services referral at this contact,315,0.2858334491867093,7193
+Homeless-services referral at this contact,320,0.2869456415959961,7193
+Homeless-services referral at this contact,325,0.28750173780063953,7193
+Homeless-services referral at this contact,330,0.28791880995412206,7193
+Homeless-services referral at this contact,335,0.28833588210760464,7193
+Homeless-services referral at this contact,340,0.28917002641456974,7193
+Homeless-services referral at this contact,345,0.289865146670374,7193
+Homeless-services referral at this contact,350,0.29083831502849994,7193
+Homeless-services referral at this contact,355,0.2915334352843042,7193
+Homeless-services referral at this contact,360,0.2923675795912693,7193
+Homeless-services referral at this contact,365,0.2932017238982344,7193
+No homeless-services referral at this contact,0,0.0,192740
+No homeless-services referral at this contact,5,0.021874027186883884,192740
+No homeless-services referral at this contact,10,0.025189374286603713,192740
+No homeless-services referral at this contact,15,0.027306215627269897,192740
+No homeless-services referral at this contact,20,0.028805644910241776,192740
+No homeless-services referral at this contact,25,0.030206495797447337,192740
+No homeless-services referral at this contact,30,0.03149320327902874,192740
+No homeless-services referral at this contact,35,0.032577565632458234,192740
+No homeless-services referral at this contact,40,0.033407699491543014,192740
+No homeless-services referral at this contact,45,0.034087371588668675,192740
+No homeless-services referral at this contact,50,0.034824115388606414,192740
+No homeless-services referral at this contact,55,0.03560236588149839,192740
+No homeless-services referral at this contact,60,0.03628722631524333,192740
+No homeless-services referral at this contact,65,0.03701878177856179,192740
+No homeless-services referral at this contact,70,0.037615440489778974,192740
+No homeless-services referral at this contact,75,0.038061637439037045,192740
+No homeless-services referral at this contact,80,0.03860122444744215,192740
+No homeless-services referral at this contact,85,0.03904742139670022,192740
+No homeless-services referral at this contact,90,0.039493618345958284,192740
+No homeless-services referral at this contact,95,0.03999688699802843,192740
+No homeless-services referral at this contact,100,0.040567604026149215,192740
+No homeless-services referral at this contact,105,0.04106568434160008,192740
+No homeless-services referral at this contact,110,0.04154819964719311,192740
+No homeless-services referral at this contact,115,0.042144858358410295,192740
+No homeless-services referral at this contact,120,0.04264812701048044,192740
+No homeless-services referral at this contact,125,0.04301131057383003,192740
+No homeless-services referral at this contact,130,0.04337449413717962,192740
+No homeless-services referral at this contact,135,0.04372211269067137,192740
+No homeless-services referral at this contact,140,0.04401265954135104,192740
+No homeless-services referral at this contact,145,0.044334336411746396,192740
+No homeless-services referral at this contact,150,0.044650824945522465,192740
+No homeless-services referral at this contact,155,0.04494137179620214,192740
+No homeless-services referral at this contact,160,0.045491335477845805,192740
+No homeless-services referral at this contact,165,0.04589602573414963,192740
+No homeless-services referral at this contact,170,0.046212514267925706,192740
+No homeless-services referral at this contact,175,0.04651862612846321,192740
+No homeless-services referral at this contact,180,0.046798796305904326,192740
+No homeless-services referral at this contact,185,0.0470634014734876,192740
+No homeless-services referral at this contact,190,0.04734875998754799,192740
+No homeless-services referral at this contact,195,0.04766524852132406,192740
+No homeless-services referral at this contact,200,0.048023243748054376,192740
+No homeless-services referral at this contact,205,0.04829303725225693,192740
+No homeless-services referral at this contact,210,0.04848500570717028,192740
+No homeless-services referral at this contact,215,0.048718480855037875,192740
+No homeless-services referral at this contact,220,0.04902459271557539,192740
+No homeless-services referral at this contact,225,0.049330704576112896,192740
+No homeless-services referral at this contact,230,0.04951748469440697,192740
+No homeless-services referral at this contact,235,0.049797654871848084,192740
+No homeless-services referral at this contact,240,0.050093390059147036,192740
+No homeless-services referral at this contact,245,0.050285358514060394,192740
+No homeless-services referral at this contact,250,0.05050845698868943,192740
+No homeless-services referral at this contact,255,0.05075749714641486,192740
+No homeless-services referral at this contact,260,0.05099616063090173,192740
+No homeless-services referral at this contact,265,0.051250389125246446,192740
+No homeless-services referral at this contact,270,0.05146311092663692,192740
+No homeless-services referral at this contact,275,0.051701774411123794,192740
+No homeless-services referral at this contact,280,0.05189893120265643,192740
+No homeless-services referral at this contact,285,0.05222579640967106,192740
+No homeless-services referral at this contact,290,0.05246964823077721,192740
+No homeless-services referral at this contact,295,0.05265124001245201,192740
+No homeless-services referral at this contact,300,0.052827643457507525,192740
+No homeless-services referral at this contact,305,0.053061118605375115,192740
+No homeless-services referral at this contact,310,0.05326346373352703,192740
+No homeless-services referral at this contact,315,0.053470997198298224,192740
+No homeless-services referral at this contact,320,0.05369409567292726,192740
+No homeless-services referral at this contact,325,0.053917194147556295,192740
+No homeless-services referral at this contact,330,0.05404171422641901,192740
+No homeless-services referral at this contact,335,0.054176610978520286,192740
+No homeless-services referral at this contact,340,0.05434782608695652,192740
+No homeless-services referral at this contact,345,0.05449828784891564,192740
+No homeless-services referral at this contact,350,0.054695444640448274,192740
+No homeless-services referral at this contact,355,0.054928919788315864,192740
+No homeless-services referral at this contact,360,0.05514682992632562,192740
+No homeless-services referral at this contact,365,0.055307668361523295,192740
+First contact (no earlier contact),0,0.0,99620
+First contact (no earlier contact),5,0.01465569162818711,99620
+First contact (no earlier contact),10,0.016653282473398916,99620
+First contact (no earlier contact),15,0.01805862276651275,99620
+First contact (no earlier contact),20,0.018992170246938365,99620
+First contact (no earlier contact),25,0.019935755872314796,99620
+First contact (no earlier contact),30,0.0208592652077896,99620
+First contact (no earlier contact),35,0.02160208793414977,99620
+First contact (no earlier contact),40,0.022174262196346117,99620
+First contact (no earlier contact),45,0.022696245733788395,99620
+First contact (no earlier contact),50,0.02322826741618149,99620
+First contact (no earlier contact),55,0.023659907649066454,99620
+First contact (no earlier contact),60,0.024232081911262797,99620
+First contact (no earlier contact),65,0.024713912868901827,99620
+First contact (no earlier contact),70,0.02521582011644248,99620
+First contact (no earlier contact),75,0.025527002609917686,99620
+First contact (no earlier contact),80,0.025838185103392895,99620
+First contact (no earlier contact),85,0.026079100582212408,99620
+First contact (no earlier contact),90,0.026330054205982733,99620
+First contact (no earlier contact),95,0.026631198554507126,99620
+First contact (no earlier contact),100,0.027042762497490463,99620
+First contact (no earlier contact),105,0.027404135715719737,99620
+First contact (no earlier contact),110,0.027695241919293314,99620
+First contact (no earlier contact),115,0.02803653884762096,99620
+First contact (no earlier contact),120,0.028387873920899417,99620
+First contact (no earlier contact),125,0.02865890383457137,99620
+First contact (no earlier contact),130,0.028929933748243326,99620
+First contact (no earlier contact),135,0.02918088737201365,99620
+First contact (no earlier contact),140,0.029411764705882353,99620
+First contact (no earlier contact),145,0.029612527604898613,99620
+First contact (no earlier contact),150,0.029783176069062438,99620
+First contact (no earlier contact),155,0.03005420598273439,99620
+First contact (no earlier contact),160,0.030345312186307972,99620
+First contact (no earlier contact),165,0.0306765709696848,99620
+First contact (no earlier contact),170,0.030967677173258382,99620
+First contact (no earlier contact),175,0.031138325637422203,99620
+First contact (no earlier contact),180,0.03125878337683196,99620
+First contact (no earlier contact),185,0.03144950813089741,99620
+First contact (no earlier contact),190,0.03162015659506123,99620
+First contact (no earlier contact),195,0.031851033928929934,99620
+First contact (no earlier contact),200,0.03203172053804457,99620
+First contact (no earlier contact),205,0.03222244529211002,99620
+First contact (no earlier contact),210,0.0323629793214214,99620
+First contact (no earlier contact),215,0.03256374222043766,99620
+First contact (no earlier contact),220,0.03278458140935555,99620
+First contact (no earlier contact),225,0.03291507729371612,99620
+First contact (no earlier contact),230,0.03306564946797832,99620
+First contact (no earlier contact),235,0.03323629793214214,99620
+First contact (no earlier contact),240,0.03340694639630596,99620
+First contact (no earlier contact),245,0.03357759486046979,99620
+First contact (no earlier contact),250,0.03374824332463361,99620
+First contact (no earlier contact),255,0.03392892993374824,99620
+First contact (no earlier contact),260,0.03408954025296125,99620
+First contact (no earlier contact),265,0.0342802650070267,99620
+First contact (no earlier contact),270,0.034450913471190524,99620
+First contact (no earlier contact),275,0.034621561935354345,99620
+First contact (no earlier contact),280,0.03475205781971492,99620
+First contact (no earlier contact),285,0.035013049588436054,99620
+First contact (no earlier contact),290,0.035133507327845814,99620
+First contact (no earlier contact),295,0.03528407950210801,99620
+First contact (no earlier contact),300,0.03539449909656695,99620
+First contact (no earlier contact),305,0.03554507127082915,99620
+First contact (no earlier contact),310,0.035715719734992976,99620
+First contact (no earlier contact),315,0.035876330054205985,99620
+First contact (no earlier contact),320,0.036097169243123874,99620
+First contact (no earlier contact),325,0.03627785585223851,99620
+First contact (no earlier contact),330,0.03635816101184501,99620
+First contact (no earlier contact),335,0.03647861875125477,99620
+First contact (no earlier contact),340,0.036659305360369404,99620
+First contact (no earlier contact),345,0.036769724954828345,99620
+First contact (no earlier contact),350,0.03694037341899217,99620
+First contact (no earlier contact),355,0.03713109817305762,99620
+First contact (no earlier contact),360,0.037241517767516566,99620
+First contact (no earlier contact),365,0.03735193736197551,99620
+Returning client (earlier contact),0,0.0,100313
+Returning client (earlier contact),5,0.032936907479588884,100313
+Returning client (earlier contact),10,0.03965587710466241,100313
+Returning client (earlier contact),15,0.04377299053961102,100313
+Returning client (earlier contact),20,0.0465742226830022,100313
+Returning client (earlier contact),25,0.049026546908177406,100313
+Returning client (earlier contact),30,0.051209713596443135,100313
+Returning client (earlier contact),35,0.053193504331442584,100313
+Returning client (earlier contact),40,0.054708761576266286,100313
+Returning client (earlier contact),45,0.056034611665487025,100313
+Returning client (earlier contact),50,0.057310617766391195,100313
+Returning client (earlier contact),55,0.058706249439255134,100313
+Returning client (earlier contact),60,0.05985266117053622,100313
+Returning client (earlier contact),65,0.06106885448546051,100313
+Returning client (earlier contact),70,0.062005921465812006,100313
+Returning client (earlier contact),75,0.06283333167186705,100313
+Returning client (earlier contact),80,0.06376042985455524,100313
+Returning client (earlier contact),85,0.06460777765593692,100313
+Returning client (earlier contact),90,0.06540528146900203,100313
+Returning client (earlier contact),95,0.06626259806804702,100313
+Returning client (earlier contact),100,0.06710994586942869,100313
+Returning client (earlier contact),105,0.06792738727782043,100313
+Returning client (earlier contact),110,0.06874482868621215,100313
+Returning client (earlier contact),115,0.0697915524408601,100313
+Returning client (earlier contact),120,0.07060899384925184,100313
+Returning client (earlier contact),125,0.07120712170905068,100313
+Returning client (earlier contact),130,0.07176537437819624,100313
+Returning client (earlier contact),135,0.07236350223799508,100313
+Returning client (earlier contact),140,0.07278219173985426,100313
+Returning client (earlier contact),145,0.07329060042068326,100313
+Returning client (earlier contact),150,0.07384885308982883,100313
+Returning client (earlier contact),155,0.07428748018701464,100313
+Returning client (earlier contact),160,0.07519464077437621,100313
+Returning client (earlier contact),165,0.07580273743183835,100313
+Returning client (earlier contact),170,0.0762014893383709,100313
+Returning client (earlier contact),175,0.07672983561452654,100313
+Returning client (earlier contact),180,0.07723824429535554,100313
+Returning client (earlier contact),185,0.07765693379721472,100313
+Returning client (earlier contact),190,0.0781553736803804,100313
+Returning client (earlier contact),195,0.07861393837289285,100313
+Returning client (earlier contact),200,0.07926191022100824,100313
+Returning client (earlier contact),205,0.07972047491352068,100313
+Returning client (earlier contact),210,0.08000957004575678,100313
+Returning client (earlier contact),215,0.08031860277331951,100313
+Returning client (earlier contact),220,0.08085691784713846,100313
+Returning client (earlier contact),225,0.08144507690927397,100313
+Returning client (earlier contact),230,0.08173417204151007,100313
+Returning client (earlier contact),235,0.0821827679363592,100313
+Returning client (earlier contact),240,0.08267123902186158,100313
+Returning client (earlier contact),245,0.08294039655877104,100313
+Returning client (earlier contact),250,0.08328930447698703,100313
+Returning client (earlier contact),255,0.08363821239520301,100313
+Returning client (earlier contact),260,0.08397715151575569,100313
+Returning client (earlier contact),265,0.08431609063630835,100313
+Returning client (earlier contact),270,0.08464506095919772,100313
+Returning client (earlier contact),275,0.08495409368676043,100313
+Returning client (earlier contact),280,0.08527309521198648,100313
+Returning client (earlier contact),285,0.08568181591618235,100313
+Returning client (earlier contact),290,0.0860805678227149,100313
+Returning client (earlier contact),295,0.08635969415728768,100313
+Returning client (earlier contact),300,0.08664878928952378,100313
+Returning client (earlier contact),305,0.08703757239839303,100313
+Returning client (earlier contact),310,0.08732666753062913,100313
+Returning client (earlier contact),315,0.08760579386520191,100313
+Returning client (earlier contact),320,0.08789488899743803,100313
+Returning client (earlier contact),325,0.08818398412967413,100313
+Returning client (earlier contact),330,0.08837339128527709,100313
+Returning client (earlier contact),335,0.08854286084555342,100313
+Returning client (earlier contact),340,0.088752205596483,100313
+Returning client (earlier contact),345,0.08898148794273923,100313
+Returning client (earlier contact),350,0.08926061427731201,100313
+Returning client (earlier contact),355,0.08956964700487474,100313
+Returning client (earlier contact),360,0.08993849251841736,100313
+Returning client (earlier contact),365,0.09019768125766352,100313
+Earlier homeless-services referral,0,0.0,7421
+Earlier homeless-services referral,5,0.17086646004581593,7421
+Earlier homeless-services referral,10,0.20185958765665005,7421
+Earlier homeless-services referral,15,0.2220724969680636,7421
+Earlier homeless-services referral,20,0.23905134078965098,7421
+Earlier homeless-services referral,25,0.24754076270044467,7421
+Earlier homeless-services referral,30,0.2569734537124377,7421
+Earlier homeless-services referral,35,0.26519337016574585,7421
+Earlier homeless-services referral,40,0.2731437811615685,7421
+Earlier homeless-services referral,45,0.27934240668373533,7421
+Earlier homeless-services referral,50,0.28405875218973187,7421
+Earlier homeless-services referral,55,0.2901226249831559,7421
+Earlier homeless-services referral,60,0.2932219377442393,7421
+Earlier homeless-services referral,65,0.29874679962269235,7421
+Earlier homeless-services referral,70,0.30225037057000403,7421
+Earlier homeless-services referral,75,0.306697210618515,7421
+Earlier homeless-services referral,80,0.3108745452095405,7421
+Earlier homeless-services referral,85,0.3143781161568522,7421
+Earlier homeless-services referral,90,0.3173426761891928,7421
+Earlier homeless-services referral,95,0.32098099986524725,7421
+Earlier homeless-services referral,100,0.3238108071688452,7421
+Earlier homeless-services referral,105,0.3266406144724431,7421
+Earlier homeless-services referral,110,0.32973992723352646,7421
+Earlier homeless-services referral,115,0.33364775636706645,7421
+Earlier homeless-services referral,120,0.33647756367066434,7421
+Earlier homeless-services referral,125,0.3386336073305484,7421
+Earlier homeless-services referral,130,0.3402506400754615,7421
+Earlier homeless-services referral,135,0.3421371782778601,7421
+Earlier homeless-services referral,140,0.34334995283654496,7421
+Earlier homeless-services referral,145,0.3456407492251718,7421
+Earlier homeless-services referral,150,0.34833580380002693,7421
+Earlier homeless-services referral,155,0.34995283654494,7421
+Earlier homeless-services referral,160,0.3527826438485379,7421
+Earlier homeless-services referral,165,0.35426492386470826,7421
+Earlier homeless-services referral,170,0.35520819296590755,7421
+Earlier homeless-services referral,175,0.3566904729820779,7421
+Earlier homeless-services referral,180,0.3585770111844765,7421
+Earlier homeless-services referral,185,0.35911602209944754,7421
+Earlier homeless-services referral,190,0.3607330548443606,7421
+Earlier homeless-services referral,195,0.3618110766743027,7421
+Earlier homeless-services referral,200,0.36423662579167226,7421
+Earlier homeless-services referral,205,0.3659884112653281,7421
+Earlier homeless-services referral,210,0.3669316803665274,7421
+Earlier homeless-services referral,215,0.36774019673898395,7421
+Earlier homeless-services referral,220,0.36935722948389704,7421
+Earlier homeless-services referral,225,0.37070475677132464,7421
+Earlier homeless-services referral,230,0.3720522840587522,7421
+Earlier homeless-services referral,235,0.3740735749898935,7421
+Earlier homeless-services referral,240,0.37555585500606387,7421
+Earlier homeless-services referral,245,0.3766338768360059,7421
+Earlier homeless-services referral,250,0.3775771459372052,7421
+Earlier homeless-services referral,255,0.378250909580919,7421
+Earlier homeless-services referral,260,0.37932893141086105,7421
+Earlier homeless-services referral,265,0.38000269505457485,7421
+Earlier homeless-services referral,270,0.3808112114270314,7421
+Earlier homeless-services referral,275,0.38188923325697344,7421
+Earlier homeless-services referral,280,0.3833715132731438,7421
+Earlier homeless-services referral,285,0.3847190405605714,7421
+Earlier homeless-services referral,290,0.38552755693302787,7421
+Earlier homeless-services referral,295,0.3863360733054844,7421
+Earlier homeless-services referral,300,0.3874140951354265,7421
+Earlier homeless-services referral,305,0.38916588060908236,7421
+Earlier homeless-services referral,310,0.3895701387953106,7421
+Earlier homeless-services referral,315,0.3902439024390244,7421
+Earlier homeless-services referral,320,0.3914566769977092,7421
+Earlier homeless-services referral,325,0.3928042042851368,7421
+Earlier homeless-services referral,330,0.3930737097426223,7421
+Earlier homeless-services referral,335,0.39388222611507884,7421
+Earlier homeless-services referral,340,0.3953645061312492,7421
+Earlier homeless-services referral,345,0.396577280689934,7421
+Earlier homeless-services referral,350,0.3972510443336478,7421
+Earlier homeless-services referral,355,0.3983290661635898,7421
+Earlier homeless-services referral,360,0.39981134617976016,7421
+Earlier homeless-services referral,365,0.40075461528095946,7421
